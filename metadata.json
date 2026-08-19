@@ -1,0 +1,6 @@
+{
+  "name": "CampusMart",
+  "description": "College-exclusive marketplace where verified students buy and sell hostel essentials, books, electronics, and furniture safely on campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
